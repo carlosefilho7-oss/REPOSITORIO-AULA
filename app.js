@@ -9,7 +9,7 @@ const portfolio = {
         "nome": "Carlos Eduardo",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "sou divertido, eu acho.",
-        "foto": "./assets/https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRufkvO4Za-cJxE3AzayuhbvKuBQdvP2koQSEcz-X9Zg&s=10",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRufkvO4Za-cJxE3AzayuhbvKuBQdvP2koQSEcz-X9Zg&s=10",
         "links": [
             {
                 "rotulo": "GitHub",
