@@ -1,7 +1,7 @@
 const portfolio = {
     "tema": {
         "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
+        "corFundo": "#d13232",
         "corCard": "#1e293b",
         "corTexto": "#f8fafc"
     },
@@ -24,9 +24,9 @@ const portfolio = {
     "secoes": [
         {
             "id": "sobre",
-            "titulo": "Sobre mim",
+            "titulo": "the goat",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "gosto muito de tecnologia hahahahahah."
         },
         {
             "id": "habilidades",
