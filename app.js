@@ -6,10 +6,10 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Carlos Eduardo",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "resumo": "sou divertido, eu acho.",
+        "foto": "./assets/https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRufkvO4Za-cJxE3AzayuhbvKuBQdvP2koQSEcz-X9Zg&s=10",
         "links": [
             {
                 "rotulo": "GitHub",
